@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Entornos locales
+.env
+.env.local
+
+# Archivos de IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos compilados / cacheados
+*.cache
